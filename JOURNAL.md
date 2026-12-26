@@ -1,8 +1,8 @@
 ---
-title: "writing bot"
-author: "dhairyadevsingh1"
-description: "a pen plotter that writes and draws on a4 paper from an image added on the phone"
-created_at: "2026-12-26"
+title: 'writing bot'
+author: 'dhairyadevsingh1'
+description: 'a pen plotter that writes and draws on a4 paper from an image added on the phone'
+created_at: '2026-12-26'
 ---
 
 # December 11: the idea
@@ -11,9 +11,9 @@ so the idea is a bot which writes on a4 paper with a normal pen. i give it an im
 
 there is a bridge which goes front and back on two rails and a small carriage on the bridge which goes left and right. then a servo lifts the pen when it has to move without drawing. only 3 movements and that is enough to write anything
 
-first it was only simple blocks to see where the pen comes and where the paper comes. the picture is a small cad i added just to show this, the sheet in the middle is the a4 paper. even with blocks one thing was clear, the bridge has to go over the full paper and not only the middle otherwise the top and bottom lines will never get written
+first it was only simple blocks to see where the pen comes and where the paper comes. the picture is my rough sketch of it. the two long ones are the side rails, the box in the middle is the main head with the pen and the dotted line is the a4 sheet. one thing was clear from this, the bridge has to go over the full paper and not only the middle otherwise the top and bottom lines will never get written
 
-![simple block cad of the idea](images/01-idea.png)
+![rough sketch of the idea](images/01-idea.jpg)
 
 **Total time spent: 3 hours**
 

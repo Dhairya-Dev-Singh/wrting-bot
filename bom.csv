@@ -1,0 +1,40 @@
+no,component,quantity needed,unit price (usd),total price (usd),product link
+1,Arduino UNO R3 compatible board,1,4.52,4.52,https://robocraze.com/products/uno-r3-board-compatible-with-arduino
+2,CNC Shield V3,1,1.82,1.82,https://robocraze.com/products/cnc-shield-for-arduino
+3,A4988 stepper driver,3,0.85,2.55,https://robocraze.com/products/a4988-stepper-motor-driver
+4,ESP32 DevKit V1,1,4.67,4.67,https://robocraze.com/products/esp32-development-board-with-cp2102-wifi-bluetooth-dual-core-30-pin
+5,NEMA 17 stepper motor,3,6.62,19.86,https://robocraze.com/products/17hs4401-nema17-stepper-motor-40mm
+6,SG90 servo,1,1.96,1.96,https://robocraze.com/products/sg90-micro-servo-motor
+7,MGN12 linear rail with MGN12H block,3,12.15,36.45,https://robokits.co.in/mechanical-parts/cnc-router-xyz-axis-part/astro-lm-guide-rail-block/lm-guideways-miniature-linear-guide-linear-slider-400mm-mgn12-mgn12h
+8,2020 aluminium extrusion,1,1.93,1.93,https://robu.in/product/easymech-20x20-t-slot-aluminium-extrusion-profile-280-mm/
+9,GT2 pulley,3,0.50,1.50,https://robocraze.com/products/gt2-6mm-belt-width-20-teeth-5mm-bore-timing-pulley
+10,GT2 idler with teeth,3,1.06,3.18,https://robocraze.com/products/2gt-20-teeth-pulley-wheel-for-belt-6mm-perlin-passive-idler-pulley-wheel-bore-5mm
+11,GT2 open belt,2.7 m,4.30,4.30,https://robu.in/product-category/3d-printer-parts/timing-belt-and-pulley/
+12,12V 5A power supply,1,4.62,4.62,https://robocraze.com/products/kento-g-12v-power-adapter-5a-60w-with-5-5mm-dc-plug-standard-ac-to-dc-power-supply
+13,DC jack to screw terminal,1,0.22,0.22,https://www.electronicscomp.com/dc-power-jack-female-with-screw-terminal
+14,Resistor 1k,1,0.08,0.08,https://quartzcomponents.com/products/1k-ohm-1-4-watt-resistor
+15,Resistor 2k,1,0.06,0.06,https://quartzcomponents.com/products/2k-ohm-1-4-watt-resistor
+16,Jumper cap,11,0.03,0.33,https://quartzcomponents.com/products/jumper-shorted-cap-headers-2-54mm-for-100-pcs
+17,Jumper wires,as required,1.77,1.77,https://robocraze.com/products/jumper-wire-set-m2m-m2f-f2f-40-pcs-each
+18,USB A to B cable,1,0.74,0.74,https://robocraze.com/products/usb-a-b-cable-1-5-metre
+19,Micro USB cable,1,0.45,0.45,https://robocraze.com/products/usb-to-micro-usb-cable
+20,Steel rod,2 x 34 mm,2.14,2.14,https://www.amazon.in/Stainless-Smooth-Diameter-Length-Projects/dp/B0FJ61LXRW
+21,M3 x 8 screw,44,0.38,1.90,https://quartzcomponents.com/products/m3-x-8mm-hex-allen-socket-head-screwpack-of-10
+22,M3 x 12 screw,1,,,https://quartzcomponents.com/collections/nuts-bolts
+23,M3 x 16 screw,36,0.75,1.50,https://robu.in/product/easymech-ss304-m3-x-16-mm-socket-head-cap-allen-bolt-25-pcs/
+24,M4 x 10 screw,4,1.22,1.22,https://robu.in/product/easymech-set-of-m4-x-8mm-socket-head-cap-allen-bolt-and-nut-12-pcs/
+25,M4 x 20 screw,16,0.93,1.86,https://robu.in/product/easymech-set-m4-x-20-mm-socket-head-cap-allen-bolt-nut-12-pcs/
+26,M5 x 10 screw,3,0.45,0.45,https://fastdep.in/product/ss-screw-allen-socket-head-m5x10mm/
+27,M5 x 25 screw,3,1.88,1.88,https://robu.in/product/easymech-set-of-m5-x-25-mm-socket-head-cap-allen-bolt-and-nut-12-pcs/
+28,M3 nut,36,1.52,1.52,https://robu.in/product/easymech-m3-ss-hex-nut-50-pcs/
+29,M4 nut,16,0.00,0.00,https://robu.in/product/easymech-set-m4-x-20-mm-socket-head-cap-allen-bolt-nut-12-pcs/
+30,M5 nut,3,0.00,0.00,https://robu.in/product/easymech-set-of-m5-x-25-mm-socket-head-cap-allen-bolt-and-nut-12-pcs/
+31,M3 T-nut,12,1.31,2.62,https://robocraze.com/products/hammer-drop-in-t-nut-m3-10-6-t
+32,M4 T-nut,4,1.51,1.51,https://robocraze.com/products/hammer-drop-in-t-nut-m4-10-6-t
+33,M5 T-nut,3,1.39,1.39,https://robocraze.com/products/hammer-drop-in-t-nut-m5-10-6-t
+34,M3 heat insert,7,0.98,0.98,https://robu.in/product/m3-x-6-mm-brass-heat-set-knurl-threaded-round-insert-nut-25-pcs/
+35,Bed,1,,,
+36,5V 2A USB charger,2,,,
+37,3D printed parts,19,,,
+38,Pen,1,,,
+,TOTAL,,,109.98,
